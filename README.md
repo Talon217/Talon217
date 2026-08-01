@@ -6,7 +6,7 @@
 
 ## 📌 Featured Repositories
 
-* 📓 **[Exercism_Daily_Script_Practice](https://github.com/Talon217/Exercism_Daily_Script_Practice)** – Using [exercism.org](https://exercism.org/) for daily studying challenges!
+* 📓 **[Exercism_Coding_Exercises](https://github.com/Talon217/Exercism_Coding_Exercises)** – Using [exercism.org](https://exercism.org/) for studying challenges!
 
 * 🛡️ **[CompTIA-APlus-Study-Log](https://github.com/Talon217/CompTIA-APlus-Study-Log/blob/main/README.md)** – My comprehensive study logs, notes, and takeaways covering core hardware, networking, and IT concepts.
 
