@@ -6,6 +6,8 @@
 
 ## 📌 Featured Repositories
 
+* 🤖 **[VLAI_Harness](https://github.com/Talon217/VLAI_Harness)** – An asynchronous, multi-tiered AI pipeline designed to accelerate technical learning through interactive, Socratic problem-solving. 
+
 * 📓 **[Exercism_Coding_Exercises](https://github.com/Talon217/Exercism_Coding_Exercises)** – Using [exercism.org](https://exercism.org/) for studying challenges!
 
 * 🛡️ **[CompTIA-APlus-Study-Log](https://github.com/Talon217/CompTIA-APlus-Study-Log/blob/main/README.md)** – My comprehensive study logs, notes, and takeaways covering core hardware, networking, and IT concepts.
@@ -14,7 +16,7 @@
 
 ## 📄 Documentation & Resume
 
-* 📑 **Resume:** Available upon request via Email(listed below)
+* 📑 **Resume:** Available upon request via Email (listed below)
 
 ---
 
